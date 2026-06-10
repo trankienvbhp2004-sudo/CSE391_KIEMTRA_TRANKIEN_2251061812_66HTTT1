@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Management</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>Hệ thông quản lí Hồ sơ Chuyển đổi số</h1>
+        <p>
+            Sở giáo dục &Đào tạo-Ứng dụng quản lý tiến trình chuyển đổi số các trường học
+        </p>
+    </div>
+
+    <div class="container">
+
+        <!-- FORM -->
+
+        <div class="left">
+
+            <h2>Thêm hồ sơ mới</h2>
+            <p>Nhập đầy đủ thông tin</p>
+
+            <form id="productForm">
+
+                <label>Tên trường </label>
+
+                <input
+                    type="text"
+                    id="productName"
+                    placeholder="Nhập tên trường"
+                >
+
+                <small id="name_error"></small>
+
+                <label>Đơn vị quản lý</label>
+
+                <select id="category">
+
+                    <option value="">
+                        -- Chọn đơn vị --
+                    </option>
+
+                    <option>Phòng GD&ĐT TP.Thủy Lợi</option>
+                    <option>Phòng GD&ĐT TP.Thủy Nguyên</option>
+                    <option>Phòng GD&ĐT TP.Trần Phú</option>
+                    <option>Phòng GD&ĐT TP.Nguyễn Tri Phương</option>
+                    <option>Phòng GD&ĐT TP.Hải Phòng</option>
+
+                </select>
+
+                <small id="category_error"></small>
+
+
+                <label>Trạng thái chuyển đổi</label>
+
+                <select id="status">
+                    <option>Chưa bắt đầu</option>
+                    <option>Đang triển khai</option>
+                    
+                </select>
+
+                <label>mô tả tiến độ</label>
+
+                <input type="text" id="address">
+
+                <small id="address_error"></small>
+
+                <div class="btn-group">
+
+                    <button type="submit">
+                        Thêm sản phẩm
+                    </button>
+
+                    <button
+                        type="reset"
+                        id="resetBtn"
+                    >
+                        Làm mới form
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+        <!-- TABLE -->
+
+        <div class="right">
+
+            <h2>Danh sách hồ sơ</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>STT</th>
+                        <th>TÊN Trường</th>
+                        <th>Đơn vị quản lí</th>
+                        <th>Trạng thái chuyển đổi</th>
+                        <th>mô tả tiến độ</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tableBody">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="data/data.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+</html>
